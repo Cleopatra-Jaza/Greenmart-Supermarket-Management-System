@@ -1,32 +1,276 @@
-# React + TypeScript + Vite
+﻿<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![Greenmart — Supermarket Management System](./public/banner.svg)
 
-Currently, two official plugins are available:
+# Greenmart — Supermarket Management System
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**A premium, modern retail operations workspace for supermarket POS, inventory, sales, and analytics.**
 
-## React Compiler
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://greenmart-supermarket-management-system.vercel.app)
+[![React](https://img.shields.io/badge/React-19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Supabase](https://img.shields.io/badge/Supabase-Ready-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+[![License](https://img.shields.io/badge/Status-Portfolio%20Project-10B981?style=for-the-badge)](#)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<br />
 
-## Expanding the Oxlint configuration
+[Live Demo](https://greenmart-supermarket-management-system.vercel.app) · [Features](#-feature-highlights) · [Quick Start](#-quick-start) · [Architecture](#-project-architecture--database-schema) · [Author](#-author)
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+</div>
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+---
+
+## Overview
+
+**Greenmart** is a supermarket management system built with **React, TypeScript, Vite, CSS, and Supabase-ready data architecture**. It brings day-to-day retail operations into one clean interface — from dashboard KPIs and POS sales to inventory control, customer records, supplier management, and business reports.
+
+The current app runs on a **local demo dataset** for instant exploration, while the repository also includes **Supabase SQL migrations, typed database definitions, and environment configuration hooks** for backend integration.
+
+## ✨ Feature Highlights
+
+| Area | What you get |
+|---|---|
+| **Dashboard** | Revenue overview, KPI cards, category mix, top products, and operational snapshots. |
+| **Point of Sale / Sales** | Fast sales workflow with product lookup, cart/checkout flow, and transaction-oriented UI. |
+| **Products & Categories** | Catalog management with pricing, SKU, category, supplier, and stock metadata. |
+| **Inventory** | Stock visibility, reorder awareness, low/out-of-stock status, and stock movement tracking. |
+| **Orders** | Order history, status tracking, payment method context, and order detail views. |
+| **Customers** | Customer profiles, tiers, spend/order history, and contact details. |
+| **Suppliers** | Supplier directory, contact information, delivery context, and purchasing support. |
+| **Reports** | Revenue trends, category distribution, hourly sales, and payment split insights. |
+| **Settings** | Store profile, tax/currency configuration, UI density, and app preferences. |
+| **UX Foundation** | Responsive layouts, lazy-loaded routes, reusable UI components, and error boundaries. |
+
+## 🧰 Tech Stack
+
+<table>
+  <tr>
+    <td align="center"><strong>Frontend</strong></td>
+    <td>React 19, TypeScript, React Router 7</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Build Tool</strong></td>
+    <td>Vite 8</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Styling</strong></td>
+    <td>Custom CSS (layout/components/pages), responsive UI</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Charts & Icons</strong></td>
+    <td>Recharts, Lucide React</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Data Layer</strong></td>
+    <td>Local demo dataset + Supabase SQL migrations / typed schema definitions</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Quality</strong></td>
+    <td>TypeScript build checks, Oxlint</td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Deployment</strong></td>
+    <td>Vercel</td>
+  </tr>
+</table>
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- **Node.js** 18+ (recommended: latest LTS)
+- **npm** 9+
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Cleopatra-Jaza/greenmart-supermarket-management-system.git
+cd greenmart-supermarket-management-system
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure environment variables
+
+Create a local environment file from the example:
+
+```bash
+# Windows PowerShell
+Copy-Item .env.example .env
+
+# macOS / Linux
+cp .env.example .env
+```
+
+Update `.env` with your public Supabase values (optional for the demo):
+
+```env
+VITE_SUPABASE_URL=https://your-project-ref.supabase.co
+VITE_SUPABASE_ANON_KEY=your-public-anon-key
+```
+
+> **Note:** Greenmart currently runs with the bundled local demo dataset by default. The environment values are read by the app's backend configuration helper for future/backend-ready integration. Do not place service-role or private secrets in frontend environment variables.
+
+### 4. Run the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL shown by Vite (typically `http://localhost:5173`).
+
+### 5. Build for production
+
+```bash
+npm run build
+npm run preview
+```
+
+## 📜 Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the Vite development server with HMR. |
+| `npm run build` | Runs TypeScript project build checks and creates a production bundle. |
+| `npm run preview` | Serves the production build locally. |
+| `npm run lint` | Runs Oxlint across the project. |
+
+## 🗂️ Project Architecture & Database Schema
+
+<details>
+<summary><strong>Open the architecture map</strong></summary>
+
+<br />
+
+### Application structure
+
+```text
+greenmart/
+├── public/                     # Static assets (favicon, banner)
+├── src/
+│   ├── components/
+│   │   ├── charts/             # Revenue, sales, category, hourly, sparkline charts
+│   │   ├── layout/             # Sidebar and header shell
+│   │   ├── ui/                 # Reusable UI primitives (Button, Card, Modal, Table, etc.)
+│   │   ├── categories/         # Category form dialog
+│   │   ├── customers/          # Customer form/details dialogs
+│   │   ├── inventory/          # Stock adjustment dialog
+│   │   ├── orders/             # Order details dialog
+│   │   ├── products/           # Product form dialog
+│   │   └── suppliers/          # Supplier form dialog
+│   ├── data/                   # Local demo dataset (products, orders, analytics, etc.)
+│   ├── features/pos/           # POS-oriented hooks/auth API helpers
+│   ├── hooks/                  # Shared hooks (theme, media query)
+│   ├── layouts/                # Auth layout and main app layout
+│   ├── lib/                    # Utilities, constants, validators, Supabase config
+│   │   └── supabase/           # SQL migrations, seed, edge function placeholder
+│   ├── pages/                  # Route-level screens
+│   ├── services/               # Checkout/dashboard/returns service modules
+│   ├── store/                  # Global store provider/context
+│   ├── styles/                 # Component/layout/page CSS
+│   ├── types/                  # App and database TypeScript types
+│   ├── App.tsx                 # Route configuration (lazy-loaded pages)
+│   └── main.tsx                # App entry point
+├── tests/                      # Integration test(s)
+├── .env.example                # Public environment variable template
+├── package.json                # Scripts and dependencies
+└── vite.config.ts              # Vite configuration
+```
+
+### Route map
+
+| Route | Screen | Purpose |
+|---|---|---|
+| `/login` | Login | Authentication entry screen. |
+| `/` | Dashboard | Business overview and KPIs. |
+| `/products` | Products | Product catalog management. |
+| `/inventory` | Inventory | Stock levels and adjustments. |
+| `/categories` | Categories | Category management. |
+| `/sales` | Sales | POS/sales flow. |
+| `/orders` | Orders | Order tracking and details. |
+| `/customers` | Customers | Customer records and profiles. |
+| `/suppliers` | Suppliers | Supplier management. |
+| `/reports` | Reports | Analytics and performance reporting. |
+| `/settings` | Settings | Store and UI configuration. |
+
+### Supabase-ready schema (migrations)
+
+The `src/lib/supabase/migrations` and related SQL files define the planned backend model for Greenmart:
+
+| SQL file | Responsibility |
+|---|---|
+| `migrations/0002_enums.sql` | Core enums/status types. |
+| `migrations/0003_profiles_stores.sql` | Profiles/stores foundation. |
+| `migrations/0004_catalog.sql` | Product catalog structures. |
+| `migrations/0005_inventory.sql` | Inventory and stock movement model. |
+| `0006_suppliers_purchasing.sql` | Suppliers and purchasing entities. |
+| `migrations/0007_sales.sql` | Sales/order-related structures. |
+| `migrations/0008_returns.sql` | Returns data model. |
+| `migrations/0009_expenses_notifications_audit.sql` | Expenses, notifications, and audit support. |
+| `migrations/0010_functions_checkout.sql` | Checkout-related DB functions. |
+| `migrations/0011_functions_purchasing_returns.sql` | Purchasing/returns DB functions. |
+| `0012_functions_reports.sql` | Reporting functions. |
+| `0013_grants_rls.sql` | Grants and row-level security policies. |
+| `0014_storage.sql` | Storage configuration. |
+| `seed.sql` | Seed data for backend setup. |
+
+### Data model snapshot (UI/domain types)
+
+Core entities used by the app include:
+
+- **Product** — SKU, category, price/cost, stock, reorder level, supplier, sales.
+- **Category** — name, color, product count, revenue/growth.
+- **Order** — customer, line items, totals/tax/discount, status, payment method, channel.
+- **Customer** — contact details, tier, total spent, order count, status.
+- **Supplier** — contact/company details, rating, product count, delivery status.
+- **Stock Movement** — in/out/adjustment events with reason, reference, and date.
+- **Transaction / Analytics** — revenue series, category share, top products, payment split.
+
+</details>
+
+## 🔐 Environment Variables
+
+| Variable | Required | Description |
+|---|---:|---|
+| `VITE_SUPABASE_URL` | Optional (for backend integration) | Your Supabase project URL. |
+| `VITE_SUPABASE_ANON_KEY` | Optional (for backend integration) | Your Supabase public anon key. |
+
+The template is provided in [`.env.example`](./.env.example).
+
+## ✅ Quality Checks
+
+Run the same checks used during development:
+
+```bash
+npm run lint
+npm run build
+```
+
+## 📌 Deployment
+
+The project is Vercel-friendly and can be deployed as a static Vite app.
+
+1. Push the repository to GitHub.
+2. Import the project in [Vercel](https://vercel.com/).
+3. Use the default Vite settings:
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+4. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in Vercel environment settings only if you are connecting a backend.
+
+**Production URL:** https://greenmart-supermarket-management-system.vercel.app
+
+## 👩‍💻 Author
+
+**M.M. Fathima Jaza**  
+GitHub: [@Cleopatra-Jaza](https://github.com/Cleopatra-Jaza)
+
+---
+
+<div align="center">
+  <sub>Built with care for modern retail operations — Greenmart.</sub>
+</div>
