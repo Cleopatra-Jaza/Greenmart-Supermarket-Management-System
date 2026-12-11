@@ -1,4 +1,4 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="380">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="100%" height="380">
   <defs>
     <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#020c0e"/>
@@ -54,7 +54,7 @@
       <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
     </circle>
     <text x="36" y="28" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="0.8">LIVE POS &amp; INVENTORY SYNC</text>
-    <text x="22" y="68" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">,920.50</text>
+    <text x="22" y="68" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="800">$48,920.50</text>
     <text x="22" y="92" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="600">+18.4% Today  |  1,420 Active SKUs</text>
     <rect x="22" y="114" width="240" height="10" rx="5" fill="#0b292c"/>
     <rect x="22" y="114" width="180" height="10" rx="5" fill="url(#emeraldGrad)">

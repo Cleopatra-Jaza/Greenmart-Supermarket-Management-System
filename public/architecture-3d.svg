@@ -1,38 +1,175 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="100%" height="230">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360" role="img" aria-label="Greenmart architecture and data flow">
   <defs>
-    <linearGradient id="aBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#031214"/>
-      <stop offset="50%" stop-color="#062220"/>
-      <stop offset="100%" stop-color="#031214"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020b0d"/>
+      <stop offset="50%" stop-color="#041517"/>
+      <stop offset="100%" stop-color="#020a0c"/>
     </linearGradient>
-    <filter id="pGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    <linearGradient id="emerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#102a2c" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#071416" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+    <filter id="glowStrong" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow" x="-10%" y="-5%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#10b981" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .sans { font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes flow { to { stroke-dashoffset: -280; } }
+      @keyframes pulse { 0%,100% { opacity: 0.3; transform: scale(0.9); } 50% { opacity: 1; transform: scale(1.15); } }
+      @keyframes float { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-8px); } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes spinR { to { transform: rotate(-360deg); } }
+      @keyframes packetA { 0% { transform: translate(0px,0px); opacity:0; } 10% { opacity:1; } 90% { opacity:1; } 100% { transform: translate(250px,0px); opacity:0; } }
+      @keyframes packetB { 0% { transform: translate(0px,0px); opacity:0; } 10% { opacity:1; } 90% { opacity:1; } 100% { transform: translate(250px,0px); opacity:0; } }
+      .flow { stroke-dasharray: 10 10; animation: flow 7s linear infinite; }
+      .flow2 { stroke-dasharray: 6 14; animation: flow 9s linear infinite; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .float { animation: float 5.5s ease-in-out infinite; }
+      .spin { animation: spin 20s linear infinite; transform-origin: 600px 185px; }
+      .spinR { animation: spinR 14s linear infinite; transform-origin: 600px 185px; }
+      .pkt1 { animation: packetA 2.8s linear infinite; }
+      .pkt2 { animation: packetA 2.8s linear infinite 0.9s; }
+      .pkt3 { animation: packetA 2.8s linear infinite 1.8s; }
+      .pkt4 { animation: packetB 2.8s linear infinite 0.3s; }
+      .pkt5 { animation: packetB 2.8s linear infinite 1.2s; }
+      .pkt6 { animation: packetB 2.8s linear infinite 2.1s; }
+    </style>
   </defs>
-  <rect width="1200" height="230" rx="18" fill="url(#aBg)" stroke="#10b981" stroke-opacity="0.3" stroke-width="1.5"/>
-  <text x="600" y="36" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="bold" letter-spacing="2">REAL-TIME 3D SYSTEM PIPELINE</text>
-  <line x1="270" y1="120" x2="470" y2="120" stroke="#10b981" stroke-width="2" stroke-dasharray="6 6"/>
-  <line x1="730" y1="120" x2="930" y2="120" stroke="#06b6d4" stroke-width="2" stroke-dasharray="6 6"/>
-  <circle cx="270" cy="120" r="6" fill="#34d399" filter="url(#pGlow)">
-    <animate attributeName="cx" values="270;470" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="730" cy="120" r="6" fill="#67e8f9" filter="url(#pGlow)">
-    <animate attributeName="cx" values="730;930" dur="2s" repeatCount="indefinite"/>
-  </circle>
-  <g transform="translate(50, 65)">
-    <rect width="220" height="110" rx="14" fill="#071e22" stroke="#10b981" stroke-width="1.8"/>
-    <text x="110" y="45" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">React 19 + Vite</text>
-    <text x="110" y="70" text-anchor="middle" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="12">TypeScript POS &amp; UI</text>
+
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)" opacity="0.7"/>
+  <ellipse cx="220" cy="180" rx="180" ry="110" fill="#10b981" fill-opacity="0.07" filter="url(#glowStrong)"/>
+  <ellipse cx="600" cy="170" rx="180" ry="110" fill="#06b6d4" fill-opacity="0.07" filter="url(#glowStrong)"/>
+  <ellipse cx="980" cy="180" rx="180" ry="110" fill="#10b981" fill-opacity="0.07" filter="url(#glowStrong)"/>
+
+  <!-- title -->
+  <g class="sans">
+    <text x="600" y="48" text-anchor="middle" font-size="13" fill="#6ee7b7" letter-spacing="5" font-weight="700">LIVE ARCHITECTURE &amp; DATA FLOW</text>
+    <text x="600" y="76" text-anchor="middle" font-size="24" fill="#ecfeff" font-weight="800">From UI interaction to secure cloud delivery</text>
   </g>
-  <g transform="translate(470, 65)">
-    <rect width="260" height="110" rx="14" fill="#071e22" stroke="#06b6d4" stroke-width="1.8" filter="url(#pGlow)"/>
-    <text x="130" y="45" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">Supabase Cloud</text>
-    <text x="130" y="70" text-anchor="middle" fill="#67e8f9" font-family="Segoe UI, Arial, sans-serif" font-size="12">PostgreSQL + Auth + RLS</text>
+
+  <!-- pipeline beams -->
+  <g filter="url(#glow)">
+    <path d="M330 185 L470 185" stroke="#10b981" stroke-opacity="0.5" stroke-width="2.5" class="flow"/>
+    <path d="M330 205 L470 205" stroke="#06b6d4" stroke-opacity="0.35" stroke-width="1.5" class="flow2"/>
+    <path d="M730 185 L870 185" stroke="#06b6d4" stroke-opacity="0.5" stroke-width="2.5" class="flow"/>
+    <path d="M730 205 L870 205" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.5" class="flow2"/>
+    <!-- packets left->mid -->
+    <circle cx="340" cy="185" r="4" fill="#34d399" class="pkt1"/>
+    <circle cx="340" cy="185" r="4" fill="#67e8f9" class="pkt2"/>
+    <circle cx="340" cy="185" r="4" fill="#a7f3d0" class="pkt3"/>
+    <!-- packets mid->right -->
+    <circle cx="740" cy="185" r="4" fill="#67e8f9" class="pkt4"/>
+    <circle cx="740" cy="185" r="4" fill="#34d399" class="pkt5"/>
+    <circle cx="740" cy="185" r="4" fill="#a7f3d0" class="pkt6"/>
   </g>
-  <g transform="translate(930, 65)">
-    <rect width="220" height="110" rx="14" fill="#071e22" stroke="#34d399" stroke-width="1.8"/>
-    <text x="110" y="45" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="800">Vercel Edge</text>
-    <text x="110" y="70" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="12">Global Live Deployment</text>
+  <!-- arrow heads -->
+  <g fill="#34d399" opacity="0.9">
+    <polygon points="470,178 484,185 470,192"/>
+    <polygon points="870,178 884,185 870,192" fill="#67e8f9"/>
   </g>
+  <!-- Node 1: React + Vite -->
+  <g class="float">
+    <g transform="translate(90,115)" filter="url(#shadow)">
+      <rect x="0" y="0" width="240" height="150" rx="20" fill="url(#glass)" stroke="#10b981" stroke-opacity="0.7" stroke-width="1.5"/>
+      <rect x="0" y="0" width="240" height="150" rx="20" fill="none" stroke="#34d399" stroke-opacity="0.12"/>
+      <!-- icon: atom-like rings -->
+      <g transform="translate(50,58)">
+        <ellipse rx="28" ry="11" fill="none" stroke="#61dafb" stroke-width="1.5"/>
+        <ellipse rx="28" ry="11" fill="none" stroke="#61dafb" stroke-width="1.5" transform="rotate(60)"/>
+        <ellipse rx="28" ry="11" fill="none" stroke="#61dafb" stroke-width="1.5" transform="rotate(120)"/>
+        <circle r="4" fill="#61dafb" class="pulse"/>
+      </g>
+      <text x="95" y="52" class="sans" font-size="22" fill="#ecfeff" font-weight="800">React 19</text>
+      <text x="95" y="74" class="sans" font-size="13" fill="#a7f3d0">+ Vite 8</text>
+      <text x="24" y="112" class="sans" font-size="11" fill="#8fb3aa">Typed UI • Lazy routes</text>
+      <text x="24" y="130" class="sans" font-size="11" fill="#8fb3aa">Component-driven POS workspace</text>
+      <g transform="translate(168,104)">
+        <rect rx="8" width="48" height="20" fill="#052e24" stroke="#10b981" stroke-opacity="0.5"/>
+        <text x="10" y="14" class="sans" font-size="9" fill="#6ee7b7" font-weight="700">SPA</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Node 2: Supabase Cloud -->
+  <g class="float" style="animation-delay:0.6s">
+    <g transform="translate(480,105)" filter="url(#shadow)">
+      <rect x="0" y="0" width="250" height="170" rx="20" fill="url(#glass)" stroke="#06b6d4" stroke-opacity="0.7" stroke-width="1.5"/>
+      <rect x="0" y="0" width="250" height="170" rx="20" fill="none" stroke="#67e8f9" stroke-opacity="0.12"/>
+      <!-- database cylinder -->
+      <g transform="translate(52,60)">
+        <ellipse cx="0" cy="-18" rx="26" ry="9" fill="#12363a" stroke="#67e8f9" stroke-width="1.2"/>
+        <path d="M-26 -18 L-26 18 C-26 24 26 24 26 18 L26 -18" fill="#0d2a2f" stroke="#67e8f9" stroke-width="1.2"/>
+        <ellipse cx="0" cy="-18" rx="26" ry="9" fill="#16474b" stroke="#67e8f9" stroke-width="1.2"/>
+        <ellipse cx="0" cy="0" rx="26" ry="9" fill="none" stroke="#34d399" stroke-opacity="0.35"/>
+        <circle cx="0" cy="-18" r="3" fill="#34d399" class="pulse"/>
+      </g>
+      <!-- orbit ring around db -->
+      <g>
+        <circle cx="52" cy="60" r="38" fill="none" stroke="#10b981" stroke-opacity="0.25" class="spin" stroke-dasharray="8 10"/>
+      </g>
+      <text x="100" y="50" class="sans" font-size="22" fill="#ecfeff" font-weight="800">Supabase</text>
+      <text x="100" y="72" class="sans" font-size="13" fill="#a7f3d0">Cloud Platform</text>
+      <g class="sans" font-size="10" fill="#cfe9ee">
+        <text x="100" y="98">PostgreSQL Database</text>
+        <text x="100" y="116">Row Level Security (RLS)</text>
+        <text x="100" y="134">Migrations + Functions</text>
+      </g>
+      <g transform="translate(24,142)">
+        <circle cx="6" cy="0" r="3" fill="#34d399" class="pulse"/>
+        <text x="16" y="4" class="sans" font-size="9" fill="#8fdcc6" letter-spacing="1">SECURE DATA LAYER</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Node 3: Vercel Edge -->
+  <g class="float" style="animation-delay:1.2s">
+    <g transform="translate(880,115)" filter="url(#shadow)">
+      <rect x="0" y="0" width="240" height="150" rx="20" fill="url(#glass)" stroke="#10b981" stroke-opacity="0.7" stroke-width="1.5"/>
+      <rect x="0" y="0" width="240" height="150" rx="20" fill="none" stroke="#34d399" stroke-opacity="0.12"/>
+      <!-- triangle / vercel mark -->
+      <g transform="translate(52,58)">
+        <polygon points="0,-28 24,16 -24,16" fill="#ecfeff" fill-opacity="0.95"/>
+        <polygon points="0,-16 14,10 -14,10" fill="#041517"/>
+        <circle cx="0" cy="0" r="30" fill="none" stroke="#10b981" stroke-opacity="0.3" class="spinR" stroke-dasharray="5 8"/>
+      </g>
+      <text x="98" y="52" class="sans" font-size="22" fill="#ecfeff" font-weight="800">Vercel</text>
+      <text x="98" y="74" class="sans" font-size="13" fill="#a7f3d0">Edge Delivery</text>
+      <text x="24" y="112" class="sans" font-size="11" fill="#8fb3aa">Global CDN • Fast previews</text>
+      <text x="24" y="130" class="sans" font-size="11" fill="#8fb3aa">Production-ready deployment</text>
+      <g transform="translate(160,104)">
+        <rect rx="8" width="56" height="20" fill="#052e24" stroke="#10b981" stroke-opacity="0.5"/>
+        <text x="10" y="14" class="sans" font-size="9" fill="#6ee7b7" font-weight="700">LIVE</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- bottom labels -->
+  <g class="sans" font-size="10" fill="#6f93a0" letter-spacing="1.5">
+    <text x="210" y="312" text-anchor="middle">CLIENT EXPERIENCE</text>
+    <text x="605" y="312" text-anchor="middle">DATA + AUTH + RLS</text>
+    <text x="1000" y="312" text-anchor="middle">GLOBAL DELIVERY</text>
+  </g>
+  <line x1="120" y1="332" x2="1080" y2="332" stroke="#163038" stroke-width="1"/>
+  <text x="600" y="350" text-anchor="middle" class="sans" font-size="10" fill="#5f8f82" letter-spacing="2">TYPED END-TO-END FLOW • SECURE BY DESIGN</text>
 </svg>
