@@ -47,6 +47,19 @@
 </div>
 
 ---
+<div align="center">
+
+### 🌐 Live Production Demo
+
+<a href="https://greenmart-supermarket-management-sy.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/LAUNCH_LIVE_DEMO-OPEN_GREENMART_APP-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live Demo" />
+</a>
+
+> **Direct Live Link:** [**https://greenmart-supermarket-management-sy.vercel.app**](https://greenmart-supermarket-management-sy.vercel.app)
+
+</div>
+
+---
 ## Overview
 
 **Greenmart** is a supermarket management system built with **React 19, TypeScript, Vite, CSS, and a Supabase-ready data architecture**. It unifies day-to-day retail operations into one modern workspace â€” from POS checkout and product catalog management to inventory control, orders, customers, suppliers, and real-time business reporting.
@@ -312,4 +325,5 @@ GitHub: [@Cleopatra-Jaza](https://github.com/Cleopatra-Jaza)
 <sub>Built with care for modern retail operations â€” Greenmart.</sub>
 
 </div>
+
 
