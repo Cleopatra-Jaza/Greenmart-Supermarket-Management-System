@@ -107,7 +107,7 @@ The application ships with a **local demo dataset** for instant exploration, whi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Cleopatra-Jaza/greenmart-supermarket-management-system.git
+git clone https://github.com/Cleopatra-Jaza/Greenmart-Supermarket-Management-System.git
 cd greenmart-supermarket-management-system
 ```
 
@@ -133,7 +133,7 @@ Update `.env` with your public Supabase values (optional for the demo):
 
 ```env
 VITE_SUPABASE_URL=https://your-project-ref.supabase.co
-VITE_SUPABASE_ANON_KEY=your-public-anon-key
+VITE_SUPABASE_PUBLISHABLE_KEY=your-public-anon-key
 ```
 
 > **Note:** Greenmart currently runs with the bundled local demo dataset by default. The environment values are read by the app's backend configuration helper for future/backend-ready integration. Do not place service-role or private secrets in frontend environment variables.
@@ -260,7 +260,7 @@ Core entities used by the app include:
 | Variable | Required | Description |
 |---|---:|---|
 | `VITE_SUPABASE_URL` | Optional (for backend integration) | Your Supabase project URL. |
-| `VITE_SUPABASE_ANON_KEY` | Optional (for backend integration) | Your Supabase public anon key. |
+| `VITE_SUPABASE_PUBLISHABLE_KEY` | Optional (for backend integration) | Your Supabase public anon key. |
 
 The template is provided in [`.env.example`](./.env.example).
 
@@ -280,7 +280,7 @@ The project is Vercel-friendly and can be deployed as a static Vite app.
 3. Use the default Vite settings:
    - **Build Command:** `npm run build`
    - **Output Directory:** `dist`
-4. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in Vercel environment settings only if you are connecting a backend.
+4. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in Vercel environment settings only if you are connecting a backend.
 
 **Live Demo:** https://greenmart-supermarket-management-sy.vercel.app
 
