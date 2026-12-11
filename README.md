@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 ![Greenmart â€” Supermarket Management System](./public/banner.svg)
 
@@ -15,38 +15,8 @@
 
 <br />
 
-## ðŸŒ Live Production Demo
-
-<a href="https://greenmart-supermarket-management-sy.vercel.app">
-  <img src="https://img.shields.io/badge/%F0%9F%9A%80%20OPEN%20LIVE%20APPLICATION-10B981?style=for-the-badge&logoColor=white&labelColor=064e3b" alt="Open Live Application" height="44" />
-</a>
-
-> **ðŸ”— Live Demo URL:** [**https://greenmart-supermarket-management-sy.vercel.app**](https://greenmart-supermarket-management-sy.vercel.app)  
-> *Click the button above or the link to explore the full Greenmart experience.*
-
-<br />
-
-[3D Capabilities](#-3d-interactive-capabilities) Â· [Architecture](#-live-architecture--data-flow) Â· [Quick Start](#-quick-start) Â· [Project Structure](#-project-structure--database-schema) Â· [Author](#-author)
-
-</div>
 ---
 
-
----
-
-<div align="center">
-
-### 🌐 Live Production Demo
-
-<a href="https://greenmart-supermarket-management-sy.vercel.app" target="_blank">
-  <img src="https://img.shields.io/badge/🚀_LAUNCH_LIVE_DEMO-OPEN_GREENMART_APP-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live Demo" />
-</a>
-
-> 🔗 **Direct Live Link:** [**https://greenmart-supermarket-management-sy.vercel.app**](https://greenmart-supermarket-management-sy.vercel.app)
-
-</div>
-
----
 <div align="center">
 
 ### 🌐 Live Production Demo
@@ -55,11 +25,12 @@
   <img src="https://img.shields.io/badge/LAUNCH_LIVE_DEMO-OPEN_GREENMART_APP-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live Demo" />
 </a>
 
-> **Direct Live Link:** [**https://greenmart-supermarket-management-sy.vercel.app**](https://greenmart-supermarket-management-sy.vercel.app)
+> 🔗 **Direct Live Link:** [**https://greenmart-supermarket-management-sy.vercel.app**](https://greenmart-supermarket-management-sy.vercel.app)
 
 </div>
 
 ---
+
 ## Overview
 
 **Greenmart** is a supermarket management system built with **React 19, TypeScript, Vite, CSS, and a Supabase-ready data architecture**. It unifies day-to-day retail operations into one modern workspace â€” from POS checkout and product catalog management to inventory control, orders, customers, suppliers, and real-time business reporting.
