@@ -1,8 +1,8 @@
 <div align="center">
 
-![Greenmart â€” Supermarket Management System](./public/banner.svg)
+![Greenmart — Supermarket Management System](./public/banner.svg)
 
-# Greenmart â€” Supermarket Management System
+# Greenmart — Supermarket Management System
 
 **A premium, 3D-styled dark emerald &amp; cyan retail operations showcase for supermarket POS, inventory, and analytics.**
 
@@ -19,13 +19,13 @@
 
 <div align="center">
 
-### 🌐 Live Production Demo
+### ?? Live Production Demo
 
 <a href="https://greenmart-supermarket-management-sy.vercel.app" target="_blank">
   <img src="https://img.shields.io/badge/LAUNCH_LIVE_DEMO-OPEN_GREENMART_APP-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Live Demo" />
 </a>
 
-> 🔗 **Direct Live Link:** [**https://greenmart-supermarket-management-sy.vercel.app**](https://greenmart-supermarket-management-sy.vercel.app)
+> ?? **Direct Live Link:** [**https://greenmart-supermarket-management-sy.vercel.app**](https://greenmart-supermarket-management-sy.vercel.app)
 
 </div>
 
@@ -33,15 +33,15 @@
 
 ## Overview
 
-**Greenmart** is a supermarket management system built with **React 19, TypeScript, Vite, CSS, and a Supabase-ready data architecture**. It unifies day-to-day retail operations into one modern workspace â€” from POS checkout and product catalog management to inventory control, orders, customers, suppliers, and real-time business reporting.
+**Greenmart** is a supermarket management system built with **React 19, TypeScript, Vite, CSS, and a Supabase-ready data architecture**. It unifies day-to-day retail operations into one modern workspace — from POS checkout and product catalog management to inventory control, orders, customers, suppliers, and real-time business reporting.
 
 The application ships with a **local demo dataset** for instant exploration, while the repository also includes **Supabase SQL migrations, typed database definitions, and public environment configuration hooks** for backend integration.
 
-## ðŸ§Š 3D Interactive Capabilities
+## 🧊 3D Interactive Capabilities
 
 <div align="center">
 
-![Greenmart 3D capabilities â€” POS terminal, inventory cube, and revenue analytics towers](./public/features-3d.svg)
+![Greenmart 3D capabilities — POS terminal, inventory cube, and revenue analytics towers](./public/features-3d.svg)
 
 </div>
 
@@ -52,11 +52,11 @@ The application ships with a **local demo dataset** for instant exploration, whi
 | **Revenue Analytics Towers** | Revenue trends, category mix, hourly sales, and payment insights for confident retail decisions. |
 | **Unified Operations Hub** | Products, categories, orders, customers, suppliers, reports, and settings in one consistent interface. |
 
-## âš¡ Live Architecture & Data Flow
+## ⚡ Live Architecture & Data Flow
 
 <div align="center">
 
-![Greenmart live architecture â€” React and Vite to Supabase Cloud to Vercel Edge](./public/architecture-3d.svg)
+![Greenmart live architecture — React and Vite to Supabase Cloud to Vercel Edge](./public/architecture-3d.svg)
 
 </div>
 
@@ -64,7 +64,7 @@ The application ships with a **local demo dataset** for instant exploration, whi
 - **Supabase Cloud (PostgreSQL + RLS)** provides the planned secure data layer with migrations, functions, and policy definitions.
 - **Vercel Edge** delivers the production build globally for fast access to the live demo.
 
-## ðŸ§° Tech Stack
+## 🧰 Tech Stack
 
 <table>
   <tr>
@@ -97,7 +97,7 @@ The application ships with a **local demo dataset** for instant exploration, whi
   </tr>
 </table>
 
-## ðŸš€ Quick Start
+## 🚀 Quick Start
 
 ### Prerequisites
 
@@ -153,7 +153,7 @@ npm run build
 npm run preview
 ```
 
-## ðŸ“œ Available Scripts
+## 📜 Available Scripts
 
 | Command | Description |
 |---|---|
@@ -162,7 +162,7 @@ npm run preview
 | `npm run preview` | Serves the production build locally. |
 | `npm run lint` | Runs Oxlint across the project. |
 
-## ðŸ—‚ï¸ Project Structure & Database Schema
+## 🗂️ Project Structure & Database Schema
 
 <details>
 <summary><strong>Open the architecture map</strong></summary>
@@ -173,35 +173,35 @@ npm run preview
 
 ```text
 greenmart/
-â”œâ”€â”€ public/                     # Static assets (3D banner, feature, architecture, footer SVGs)
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ components/
-â”‚   â”‚   â”œâ”€â”€ charts/             # Revenue, sales, category, hourly, sparkline charts
-â”‚   â”‚   â”œâ”€â”€ layout/             # Sidebar and header shell
-â”‚   â”‚   â”œâ”€â”€ ui/                 # Reusable UI primitives (Button, Card, Modal, Table, etc.)
-â”‚   â”‚   â”œâ”€â”€ categories/         # Category form dialog
-â”‚   â”‚   â”œâ”€â”€ customers/          # Customer form/details dialogs
-â”‚   â”‚   â”œâ”€â”€ inventory/          # Stock adjustment dialog
-â”‚   â”‚   â”œâ”€â”€ orders/             # Order details dialog
-â”‚   â”‚   â”œâ”€â”€ products/           # Product form dialog
-â”‚   â”‚   â””â”€â”€ suppliers/          # Supplier form dialog
-â”‚   â”œâ”€â”€ data/                   # Local demo dataset (products, orders, analytics, etc.)
-â”‚   â”œâ”€â”€ features/pos/           # POS-oriented hooks/auth API helpers
-â”‚   â”œâ”€â”€ hooks/                  # Shared hooks (theme, media query)
-â”‚   â”œâ”€â”€ layouts/                # Auth layout and main app layout
-â”‚   â”œâ”€â”€ lib/                    # Utilities, constants, validators, Supabase config
-â”‚   â”‚   â””â”€â”€ supabase/           # SQL migrations, seed, edge function placeholder
-â”‚   â”œâ”€â”€ pages/                  # Route-level screens
-â”‚   â”œâ”€â”€ services/               # Checkout/dashboard/returns service modules
-â”‚   â”œâ”€â”€ store/                  # Global store provider/context
-â”‚   â”œâ”€â”€ styles/                 # Component/layout/page CSS
-â”‚   â”œâ”€â”€ types/                  # App and database TypeScript types
-â”‚   â”œâ”€â”€ App.tsx                 # Route configuration (lazy-loaded pages)
-â”‚   â””â”€â”€ main.tsx                # App entry point
-â”œâ”€â”€ tests/                      # Integration test(s)
-â”œâ”€â”€ .env.example                # Public environment variable template
-â”œâ”€â”€ package.json                # Scripts and dependencies
-â””â”€â”€ vite.config.ts              # Vite configuration
+├── public/                     # Static assets (3D banner, feature, architecture, footer SVGs)
+├── src/
+│   ├── components/
+│   │   ├── charts/             # Revenue, sales, category, hourly, sparkline charts
+│   │   ├── layout/             # Sidebar and header shell
+│   │   ├── ui/                 # Reusable UI primitives (Button, Card, Modal, Table, etc.)
+│   │   ├── categories/         # Category form dialog
+│   │   ├── customers/          # Customer form/details dialogs
+│   │   ├── inventory/          # Stock adjustment dialog
+│   │   ├── orders/             # Order details dialog
+│   │   ├── products/           # Product form dialog
+│   │   └── suppliers/          # Supplier form dialog
+│   ├── data/                   # Local demo dataset (products, orders, analytics, etc.)
+│   ├── features/pos/           # POS-oriented hooks/auth API helpers
+│   ├── hooks/                  # Shared hooks (theme, media query)
+│   ├── layouts/                # Auth layout and main app layout
+│   ├── lib/                    # Utilities, constants, validators, Supabase config
+│   │   └── supabase/           # SQL migrations, seed, edge function placeholder
+│   ├── pages/                  # Route-level screens
+│   ├── services/               # Checkout/dashboard/returns service modules
+│   ├── store/                  # Global store provider/context
+│   ├── styles/                 # Component/layout/page CSS
+│   ├── types/                  # App and database TypeScript types
+│   ├── App.tsx                 # Route configuration (lazy-loaded pages)
+│   └── main.tsx                # App entry point
+├── tests/                      # Integration test(s)
+├── .env.example                # Public environment variable template
+├── package.json                # Scripts and dependencies
+└── vite.config.ts              # Vite configuration
 ```
 
 ### Route map
@@ -245,17 +245,17 @@ The `src/lib/supabase/migrations` and related SQL files define the planned backe
 
 Core entities used by the app include:
 
-- **Product** â€” SKU, category, price/cost, stock, reorder level, supplier, sales.
-- **Category** â€” name, color, product count, revenue/growth.
-- **Order** â€” customer, line items, totals/tax/discount, status, payment method, channel.
-- **Customer** â€” contact details, tier, total spent, order count, status.
-- **Supplier** â€” contact/company details, rating, product count, delivery status.
-- **Stock Movement** â€” in/out/adjustment events with reason, reference, and date.
-- **Transaction / Analytics** â€” revenue series, category share, top products, payment split.
+- **Product** — SKU, category, price/cost, stock, reorder level, supplier, sales.
+- **Category** — name, color, product count, revenue/growth.
+- **Order** — customer, line items, totals/tax/discount, status, payment method, channel.
+- **Customer** — contact details, tier, total spent, order count, status.
+- **Supplier** — contact/company details, rating, product count, delivery status.
+- **Stock Movement** — in/out/adjustment events with reason, reference, and date.
+- **Transaction / Analytics** — revenue series, category share, top products, payment split.
 
 </details>
 
-## ðŸ” Environment Variables
+## 🔐 Environment Variables
 
 | Variable | Required | Description |
 |---|---:|---|
@@ -264,14 +264,14 @@ Core entities used by the app include:
 
 The template is provided in [`.env.example`](./.env.example).
 
-## âœ… Quality Checks
+## ✅ Quality Checks
 
 ```bash
 npm run lint
 npm run build
 ```
 
-## ðŸ“Œ Deployment
+## 📌 Deployment
 
 The project is Vercel-friendly and can be deployed as a static Vite app.
 
@@ -284,16 +284,16 @@ The project is Vercel-friendly and can be deployed as a static Vite app.
 
 **Live Demo:** https://greenmart-supermarket-management-sy.vercel.app
 
-## ðŸ‘©â€ðŸ’» Author
+## 👩‍💻 Author
 
 **M.M. Fathima Jaza**  
 GitHub: [@Cleopatra-Jaza](https://github.com/Cleopatra-Jaza)
 
 <div align="center">
 
-![Footer â€” Designed and engineered by M.M. Fathima Jaza](./public/footer-3d.svg)
+![Footer — Designed and engineered by M.M. Fathima Jaza](./public/footer-3d.svg)
 
-<sub>Built with care for modern retail operations â€” Greenmart.</sub>
+<sub>Built with care for modern retail operations — Greenmart.</sub>
 
 </div>
 
